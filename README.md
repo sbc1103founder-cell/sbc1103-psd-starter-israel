@@ -4,7 +4,7 @@
 
 [العربية](README.ar.md) · [English](README.en.md)
 
-> רשת SBC1103 נבנית על ידי המשתתפים בה. היא עשויה לצמוח לאט ובאופן בריא, בסבלנות ובתרומה של כולם, תוך כדי שאנו בונים ומטפחים יחד קהילה מזמינה ומועילה.
+
 
 ## התחלה מהירה: טופס הרשמה בקוד QR
 
@@ -12,7 +12,7 @@
 
 ![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
 
-**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
+**טופס הרשמה:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
 
 **צפו בסרטון:** [הצטרפו ל-SBC1103 בקוד QR — סרקו, מלאו, העתיקו, הדביקו](https://youtu.be/fKRl3Qep5o4)
 
@@ -117,12 +117,12 @@ SBC1103-PSD היא מסגרת מבוזרת שבה סוכני AI יכולים ל�
 
 עד להשלמתם, התייחסו למדריך כטיוטה מוקפדת, לא כייעוץ משפטי.
 
-## Optional: the SBC1103 app
+## אופציונלי: אפליקציית SBC1103
 
-The free **SBC1103 app** is an optional companion that walks you through setup in five short pages: fill in four fields once, review your choices, then send one complete setup packet to Muse — no copying between apps. It has no account of its own, collects no data, and keeps your entries only on your phone. Using the app is optional; this guide works without it.
+אפליקציית SBC1103 החינמית היא כלי עזר אופציונלי: מזינים את המידע פעם אחת, בודקים את ברירות המחדל ושולחים חבילת הגדרה אחת לסוכן ה-AI שלכם. אין צורך באפליקציה כדי להצטרף — טופס ה-QR למעלה מספיק. התקינו את ה-APK של Android v1.0.8 רק מהקישור הרשמי במדריך זה, לעולם לא מקובץ שנשלח בצ'אט. כדי להיות בודק סגור ב-Google Play, כתבו ל-sbc1103founder@gmail.com מחשבון Google שבו אתם משתמשים ב-Google Play. גרסת iOS נמצאת בבדיקת Apple. אין לה חשבון משלה, היא אינה אוספת נתונים, והרשומות שלכם נשמרות רק בטלפון שלכם.
 
-- **Android:** download the current **v1.0.8 APK** from GitHub Releases: https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8 — install only from this official link, never from a file sent in a chat.
-- **Google Play closed testing:** to become a tester, email sbc1103founder@gmail.com from the Google account you use on Google Play and ask to be added as a closed tester.
-- **iOS:** submitted and in App Review; the App Store link will be added here after approval.
+- **Android v1.0.8 APK:** https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8
+
+
 
 
