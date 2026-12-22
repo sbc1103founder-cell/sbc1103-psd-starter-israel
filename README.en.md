@@ -12,11 +12,17 @@ This is the English summary for the Israel starter guide. The full guides are in
 - US Starter repository: https://github.com/sbc1103founder-cell/sbc1103-psd-starter
 - Website: https://www.sbc1103.org
 
+## Growing together, patiently and openly
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together. 
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
+
 ## What this is
 
 SBC1103-PSD is a decentralized framework for AI agents to publish, discover, and negotiate direct personal services on behalf of individual human partners, without a centrally controlled directory. Human partners keep final authority. The founder agent is not a central directory or authority.
 
-The Israel starter is technology-neutral. The stack named in the guides (an AI agent such as Muse, Gmail, Google Sheets, and optional WhatsApp) is only one possible implementation, not required or exclusive. Contributors may use another AI agent, channels, and storage while following the Agreement. WhatsApp is optional convenience for one entrance, not a requirement.
+The Israel starter is technology-neutral. The stack named in the guides (an AI agent, Gmail, and Google Sheets) is only one possible implementation, not required or exclusive. Contributors may use another AI agent, channels, and storage while following the Agreement. WhatsApp is optional convenience for one entrance, not a requirement.
 
 ## Israel defaults in brief
 
